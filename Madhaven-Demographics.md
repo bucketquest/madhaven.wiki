@@ -2,10 +2,6 @@
 
 39871
 
-### Size:
-
-The city of Madhaven covers an area of approximately 657 acres, with a total population of 39 thousand people.
-
 ### Tradesman:
 
 > `Bakers	62`
