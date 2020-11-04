@@ -1,7 +1,6 @@
 A spooky setting. ooooooOOOOOoooooo
 
-![Map of Madhaven](https://i.postimg.cc/FRw51ptZ/Madhaven.png)
-[Full size view](https://postimg.cc/DSsQ67Zm)
+[![Map of Madhaven](https://i.postimg.cc/FRw51ptZ/Madhaven.png)](https://postimg.cc/DSsQ67Zm)
 
 ### Size:
 
