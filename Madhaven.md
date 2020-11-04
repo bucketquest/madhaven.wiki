@@ -24,3 +24,33 @@ It's a city of roughly forty thousand beings.
 * Golde: Female Human Fighter, Neutral. Golde has a long face, with brown hair and brown eyes. She wears banded mail and wields a long sword and shield. Golde has an animal companion, a brown bear named Dricio.
 * Joyce Geddaye: Female Human Paladin, Good. Joyce is short and thin, with tangled golden hair and large brown eyes. She wears splint mail and wields a spear and shield. Joyce has an animal companion, a white warhorse named Brytheue.
 * Kater: Female Human Merchant, Evil. Kater is slender, with braided red hair and large green eyes. She wears worn clothing and several small tools hang from her belt. Kater is secretive and haughty.
+
+### Districts:
+
+[Armorer's Ward](Armorer's-Ward)
+[Blackgrove Ward](Blackgrove-Ward)
+[Brassgate Borough](Brassgate-Borough)
+[Bridge Borough](Bridge-Borough)
+[Brightbell Farthing](Brightbell-Farthing)
+[Court Borough](Court-Borough)
+[Crown Borough](Crown-Borough)
+[Crown Farthing](Crown-Farthing)
+[Dock Ward](Dock-Ward)
+[East Castle Farthing](East-Castle-Farthing)
+[East Craftsman's Borough](East-Craftsman's-Borough)
+[Feytower District](Feytower-District)
+[Ford Village](Ford-Village)
+[Greatcoin Borough](Greatcoin-Borough)
+[Greater Goldenlamp Village](Greater-Goldenlamp-Village)
+[Heath Borough](Heath-Borough)
+[Heath District](Heath-District)
+[Lower Servant's Borough](Lower-Servant's-Borough)
+[Market](Market)
+[Mastiff's Farthing](Mastiff's-Farthing)
+[Orb Farthing](Orb-Farthing)
+[Orb Ward](Orb-Ward)
+[South Falls Borough](South-Falls-Borough)
+[Sword Ward](Sword-Ward)
+[Throne Village](Throne-Village)
+[Upper Arcanist's Village](Upper-Arcanist's-Village)
+[Upper Demon's Village](Upper-Demon's-Village)
