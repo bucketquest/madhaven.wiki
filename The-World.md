@@ -1,3 +1,1 @@
-![World Map](https://i.postimg.cc/y6FShYnV/The-World-no-labels.png)
-
-[Full Size](https://postimg.cc/0ryQPvL3)
+[![The-World-no-labels.png](https://i.postimg.cc/y6FShYnV/The-World-no-labels.png)](https://postimg.cc/0ryQPvL3)
