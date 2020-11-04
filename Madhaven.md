@@ -1,4 +1,6 @@
-It's a city of [roughly forty thousand beings](Madhaven-Demographics).
+### Size:
+
+The city of Madhaven covers an area of approximately 657 acres, with a total population of [39 thousand people](Madhaven-Demographics).
 
 ![Map of Madhaven](https://i.postimg.cc/FRw51ptZ/Madhaven.png)
 [Full size view](https://postimg.cc/DSsQ67Zm)
