@@ -1,3 +1,5 @@
+This session will establish all the main PCs, their relationships, and the central conflict. This session is a sequence of four to eight scenes. The overall change in value of the sequence is the party becomes a resilient body of mutual support. 
+
 # Outline
 ## Ship under brief Quarantine
 ### Focus
