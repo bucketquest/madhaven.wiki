@@ -1,0 +1,1 @@
+Multiple Mercs with enchantment to prevent undead from attacking them. Someone hidden near by is casting a raising spell on the area.
