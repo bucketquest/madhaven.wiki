@@ -8,7 +8,7 @@ A quick battle with one undead and a few bystanders
 ### Plot points
 * Old wizard dying
 * Creates Leshi to investigate their death
-* Encounter with now undead wizard
+* [Encounter](S1E:-Undead-Wizard) with now undead wizard
 * Lock down of ship by city guards
 
 ## Two weeks Quarantine
@@ -30,7 +30,7 @@ Party leaves the ship or one week into quarantine.
 A Longer battle with mercs with undead making potion
 
 ### Plot points
-* Party ambushed
+* Party [ambushed](S1E:-Ambush)
 * Investigation of attack
 * Cover up or reveal
 
