@@ -1,0 +1,1 @@
+They have a pressing desire to solve mysteries, look for clues, and muse darkly to himself in a 1940s style internal monologue. They were created in a rushed slightly botched manner as a powerful wizard died. The originally purpose was to investigate the wizards death but instead just instilled a vague sense of sleuthing. 
