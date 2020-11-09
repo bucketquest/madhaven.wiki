@@ -1,0 +1,1 @@
+A local of a neighbor in Mad Haven. They are a political exile due to a power struggle long ago. They were a spy for the losing side. They are chosen to return.
