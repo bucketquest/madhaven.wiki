@@ -1,0 +1,1 @@
+Write down interesting impov'd NPCs here.
