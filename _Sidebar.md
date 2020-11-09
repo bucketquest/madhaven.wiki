@@ -2,6 +2,6 @@
 
 [World Map](The-World)
 
-[PC List](PC:-All)
+[PC List](./PC:-All)
 
-[NPC List](NPC:-All)
+[NPC List](./NPC:-All)
